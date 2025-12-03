@@ -221,7 +221,7 @@ IP Addr: 192.168.6.39
 <p class="callout info">FineReport開發</p>
 
 
-<div id="bkmrk-%E6%BF%80%E6%B4%BB%E7%A2%BC%3A99c71029-6cd15bd"><div><div>激活碼:99c71029-6cd15bd56-d313-38a62f59892c</div><div>安裝檔案:公共槽/Tool/FineReport11.0&amp;套件安裝檔</div><div>設定工作區間</div><div>[https://help.fanruan.com/finereport-tw/doc-view-4019.html](https://help.fanruan.com/finereport-tw/doc-view-4019.html)</div><div> </div></div></div>[![image.png](http://192.168.6.30:6875/uploads/images/gallery/2023-03/scaled-1680-/image.png)](http://192.168.6.30:6875/uploads/images/gallery/2023-03/image.png)
+<div id="bkmrk-%E6%BF%80%E6%B4%BB%E7%A2%BC%3A99c71029-6cd15bd"><div><div>安裝檔案:公共槽/Tool/FineReport11.0&amp;套件安裝檔</div><div>設定工作區間</div><div>[https://help.fanruan.com/finereport-tw/doc-view-4019.html](https://help.fanruan.com/finereport-tw/doc-view-4019.html)</div><div> </div></div></div>[![image.png](http://192.168.6.30:6875/uploads/images/gallery/2023-03/scaled-1680-/image.png)](http://192.168.6.30:6875/uploads/images/gallery/2023-03/image.png)
 
 <p class="callout success">目前使用</p>
 
