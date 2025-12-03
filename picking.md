@@ -218,28 +218,9 @@ IP Addr: 192.168.6.39
 
 使用memberController繼承，該類別即可對API進行前台登入驗證，並取得使用者資料。
 
-<p class="callout info">FineReport開發</p>
 
 
-<div id="bkmrk-%E6%BF%80%E6%B4%BB%E7%A2%BC%3A99c71029-6cd15bd"><div><div>安裝檔案:公共槽/Tool/FineReport11.0&amp;套件安裝檔</div><div>設定工作區間</div><div>[https://help.fanruan.com/finereport-tw/doc-view-4019.html](https://help.fanruan.com/finereport-tw/doc-view-4019.html)</div><div> </div></div></div>[![image.png](http://192.168.6.30:6875/uploads/images/gallery/2023-03/scaled-1680-/image.png)](http://192.168.6.30:6875/uploads/images/gallery/2023-03/image.png)
 
-<p class="callout success">目前使用</p>
-
-- 挑工需求單報表\[開發ING\]
-- 引進案件報表
-
-限制只能用公司內部區域網路，故不符合社福加盟主使用。
-
-- 內嵌在前端頁面
-    
-    使用iframe進行內嵌FineReport 頁面
-
-```Javascript
-const fineReportURL = 'http://192.168.6.74:8080/webroot/decision/view/report?viewlet=Picker%252F%25E6%258C%2591%25E5%25B7%25A5%25E9%259C%2580%25E6%25B1%2582%25E5%2596%25AE%25E4%25BD%259C%25E6%25A5%25AD_240216%25E7%25B5%2582%25E7%2589%2588.cpt&user_no=';
-
-<iframe src={fineReportURL + userNo } width={'100%'} height={850}></iframe>
-
-```
 
 # 前站功能說明
 
@@ -397,9 +378,6 @@ const fineReportURL = 'http://192.168.6.74:8080/webroot/decision/view/report?vie
 <div id="bkmrk--2">  
 </div>
 
-# 文件說明
-
-<div class="ts-wiki-page-content-parent" id="bkmrk-api%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6%E2%86%92https%3A%2F%2Fdocs"><div class="ts-wiki-page-content"><div acc-role-dom="canvas-section" class="page-sections" role="application"><div class="wiki-section-and-add" ng-repeat="wikiSection in wikiPageCtrl.canvas.selectedPage.sections"><div aria-label="最後一個區段: 文件說明。 按下 Enter 以編輯區段標題、按向下鍵以顯示新增區段按鈕，而按下 ESC 以返回先前的功能表。" class="ts-wiki-section" id="bkmrk-api%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6%E2%86%92https%3A%2F%2Fdocs-0" ng-attr-calling-screen-focus="{{(wikiSectionCtrl.isFirst) ? 'first-section' : undefined}}" ng-class="{'ts-wiki-section-editing': wikiSection.editing && wikiSectionCtrl.editorReady, 'ts-wiki-section-locked': wikiSection.locked}" simple-focus="wikiSectionCtrl.constructAriaLabelForSection($event, wikiSection.title)" tabindex="-1"><div acc-role-dom="canvas-inside-section" class="wiki-canvas-inside-section"><div class="ts-wiki-section-view" ng-if="!wikiSection.editing || !wikiSectionCtrl.editorReady"><div class="ts-wiki-viewer" ng-class="{'ts-wiki-viewer-section-locked': wikiSection.locked}"><div class="ts-wiki-viewer-content-and-marker"><div acc-role-dom="canvas-inside-section" aria-labelledby="wiki-viewer-content-5" class="ts-wiki-viewer-content html" compile="wikiViewerCtrl.contentToRender" data-clickable-element="" data-tid="wiki-viewer-content-5" id="bkmrk-api%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6%E2%86%92https%3A%2F%2Fdocs-1" ng-class="::{'default-cursor' : wikiViewerCtrl.shouldShowDefaultCursor}" simple-focus="wikiViewerCtrl.setAriaLabelledbyForSectionContent($event)" tabindex="-1"><div>API說明文件→[https://docs.google.com/document/d/1FP5DEkuugnJbzFYdzHtbNEvQBegOWF8l4qW4t-K7bWQ/edit?usp=sharing](https://docs.google.com/document/d/1FP5DEkuugnJbzFYdzHtbNEvQBegOWF8l4qW4t-K7bWQ/edit?usp=sharing "https://docs.google.com/document/d/1fp5dekuugnjbzfydzhtbnevqbegowf8l4qw4t-k7bwq/edit?usp=sharing")</div><div> </div><div>資料庫TableSchema→[https://docs.google.com/spreadsheets/d/19hRXx1eAKaPUbhU\_mJciXVsRmfy8aw-cgnLezzK4\_lo/edit?usp=sharing](https://docs.google.com/spreadsheets/d/19hRXx1eAKaPUbhU_mJciXVsRmfy8aw-cgnLezzK4_lo/edit?usp=sharing "https://docs.google.com/spreadsheets/d/19hrxx1eakapubhu_mjcixvsrmfy8aw-cgnlezzk4_lo/edit?usp=sharing")</div><div> </div><div>轉存表格化PDF檔案注意事項→[https://docs.google.com/document/d/1H0tvUj1jMqMQhSw5HRKX9ZkQ9DOezGYmQ1zl6S1d5G0/edit?usp=sharing](https://docs.google.com/document/d/1H0tvUj1jMqMQhSw5HRKX9ZkQ9DOezGYmQ1zl6S1d5G0/edit?usp=sharing "https://docs.google.com/document/d/1h0tvuj1jmqmqhsw5hrkx9zkq9doezgymq1zl6s1d5g0/edit?usp=sharing")</div></div></div><div class="acc-hidden-element"><span aria-label="按 Enter 鍵即可編輯區段內容。" id="bkmrk-"></span><span aria-label="按 Enter 鍵即可編輯區段標題。" id="bkmrk--0"></span></div></div></div></div></div><div class="post-section" data-tid="canvas-post-section-5"><div class="add-section"><div class="add-section-button"></div></div></div></div></div></div></div>
 
 # 容器指令(docker)
 
